@@ -1,0 +1,119 @@
+/* Estilo geral do site */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin: 20px 0;
+}
+
+.btn {
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #005fa3;
+}
+
+/* ---------------- JOGO DA VELHA ---------------- */
+body.jogo-da-velha header {
+  background-color: #0077cc;
+  color: white;
+  padding: 20px 0;
+}
+
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.celula {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  border: 2px solid #0077cc;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.celula:hover {
+  background-color: #e0f0ff;
+}
+
+#mensagem {
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+#reiniciar {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #0077cc;
+  color: white;
+}
+
+#reiniciar:hover {
+  background-color: #005fa3;
+}
+
+/* ---------------- PEDRA, PAPEL E TESOURA ---------------- */
+body.pedra-papel-tesoura header {
+  background-color: #ff6347; /* cor diferente para o jogo */
+  color: white;
+  padding: 20px 0;
+}
+
+.modo-jogo button.opcao {
+  font-size: 1.5rem;
+  padding: 15px 25px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 2px solid #ff6347;
+  cursor: pointer;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.modo-jogo button.opcao:hover {
+  background-color: #ffe0d9;
+}
+
+.resultado p {
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+body.pedra-papel-tesoura #reiniciar {
+  background-color: #ff6347;
+  color: white;
+}
+
+body.pedra-papel-tesoura #reiniciar:hover {
+  background-color: #cc4c36;
+}
